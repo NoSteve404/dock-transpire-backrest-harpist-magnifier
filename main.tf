@@ -3,6 +3,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "www" {
+  # Without bucket the name is randomised
   tags = {
     Environment = "Staging"
   }
