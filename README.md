@@ -1,6 +1,6 @@
 # S3 Static Website
 
-S3 website with random domain name. Public to all addresses. Available over HTTP.
+S3 website with random domain name. Public to all addresses. Available over HTTP. Loosely follows Hashicorp example project, [learn-terraform-cloudflare-static-website](https://github.com/hashicorp-education/learn-terraform-cloudflare-static-website)
 
 ## Terraform
 
